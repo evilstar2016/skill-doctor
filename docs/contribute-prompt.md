@@ -29,7 +29,7 @@ Use this when scan, conflicts, or audit flags something that is actually fine.
   Command / Finding / Expected behavior / skill-doctor version.
 - Do NOT open a pull request for this track. The issue is the deliverable.
 
-TRACK B - add a missing platform adapter
+TRACK B - add a missing platform adapter (PAUSED: maintenance mode, do not pick this track)
 Follow ADDING_PLATFORM.md end to end. In short:
 1. Add the lowercase platform id to `Platform` in `src/types/skill.ts`.
 2. Create `src/platforms/adapters/<agent>.ts` exporting one `PlatformAdapter`.
@@ -84,7 +84,7 @@ failed before your change - stop and report the blocker. Do not guess and do not
 | Track | What you get | Repo artifact | Needs code |
 |---|---|---|---|
 | A · false positive | A triaged issue with a reproducible case | `.github/ISSUE_TEMPLATE/false_positive.yml` | No |
-| B · platform adapter | Support for your agent or editor | `src/platforms/adapters/<agent>.ts` | Yes |
+| B · platform adapter (paused) | Support for your agent or editor | `src/platforms/adapters/<agent>.ts` | Yes |
 | C · audit rule | A new class of risky instruction gets caught | `src/types/audit.ts` + `src/audit/rules.ts` | Yes |
 
 All three already exist as real paths - `infcode` was added through Track B, and the four
