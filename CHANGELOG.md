@@ -4,6 +4,12 @@ All notable changes to `skill-doctor` are documented here.
 
 ## Unreleased
 
+## 0.7.2 - 2026-12-25
+
+### Project status
+
+- The project is now in maintenance mode: only security fixes and scan-accuracy fixes are planned. See `ROADMAP.md`.
+
 ### Features
 
 - Extend Claude Code coverage to match the official `.claude` layout: scan `~/.claude/commands`, `~/.claude/rules`, `.claude/rules` and `CLAUDE.local.md`, and include `~/.claude/agents` and `.claude/agents` subagent descriptions in context cost estimates only. Rules without `paths` frontmatter count as always-on; path-scoped rules count as file-scoped.
