@@ -2,16 +2,18 @@
 
 Thanks for helping improve `skill-doctor`. The most useful contributions right now are small, reproducible reports from real agent setups.
 
+The project is in [maintenance mode](ROADMAP.md): security fixes and scan-accuracy fixes are welcome, but new platforms and features are not being accepted.
+
 ## Contribute in one paste
 
-New here? Copy the prompt in [docs/contribute-prompt.md](docs/contribute-prompt.md) ([中文](docs/contribute-prompt.zh-CN.md)) into your agent. It inspects your local setup, picks one of the three tracks below, verifies the change with the repository gates, and opens the pull request for you.
+New here? Copy the prompt in [docs/contribute-prompt.md](docs/contribute-prompt.md) ([中文](docs/contribute-prompt.zh-CN.md)) into your agent. It inspects your local setup, picks one of the open tracks, verifies the change with the repository gates, and opens the pull request for you.
 
 ## Good first contributions
 
 - Report a false positive from `skill-doctor conflicts`.
-- Request a missing platform path for an agent or editor.
+- Report a missing or changed path for a platform that is already supported.
 - Add a safe fixture that represents a real skill/rule/instruction format.
-- Add or update a platform adapter using [ADDING_PLATFORM.md](ADDING_PLATFORM.md).
+- Fix an existing platform adapter using [ADDING_PLATFORM.md](ADDING_PLATFORM.md).
 - Improve wording for audit findings so users can act on them faster.
 - Add tests for a platform resolver or audit rule.
 

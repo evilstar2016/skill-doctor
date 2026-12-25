@@ -29,7 +29,7 @@ rules、instruction 文件和 MCP 配置。仓库：github.com/evilstar2016/skil
   Command / Finding / Expected behavior / skill-doctor 版本。
 - 这条轨道不要提 PR，issue 本身就是交付物。
 
-轨道 B —— 补一个缺失的平台适配器
+轨道 B —— 补一个缺失的平台适配器（暂停：项目处于维护模式，不要选这条）
 严格按 ADDING_PLATFORM.md 走完全程。要点：
 1. 在 `src/types/skill.ts` 的 `Platform` 里加小写平台 id。
 2. 新建 `src/platforms/adapters/<agent>.ts`，导出一个 `PlatformAdapter`。
@@ -83,7 +83,7 @@ PR 正文必须写清：改了什么、为什么改、你跑了哪些命令验�
 | 轨道 | 你得到什么 | 落到仓库的产物 | 要不要写代码 |
 |---|---|---|---|
 | A · 误报 | 一个可复现的 issue | `.github/ISSUE_TEMPLATE/false_positive.yml` | 不用 |
-| B · 平台适配器 | 支持你的 agent 或编辑器 | `src/platforms/adapters/<agent>.ts` | 要 |
+| B · 平台适配器（暂停） | 支持你的 agent 或编辑器 | `src/platforms/adapters/<agent>.ts` | 要 |
 | C · 审计规则 | 一类危险指令被识别出来 | `src/types/audit.ts` + `src/audit/rules.ts` | 要 |
 
 三条都是**真实存在的贡献路径**，不是编出来凑数的：`infcode` 适配器就是这么进来的，

@@ -2,7 +2,13 @@
 
 `skill-doctor` is a local diagnostics CLI for AI agent skills, rules, and instruction files. The current goal is to make it useful enough that developers can run it once, understand a real problem in their setup, and share it with teammates.
 
-## Near-term priorities
+## Status: maintenance mode (since December 2026)
+
+- In scope: security fixes, and fixes for wrong or missing scan results on platforms that are already supported.
+- Out of scope: new platforms, UI features, and skill-library features.
+- The paused sections below are kept for reference only.
+
+## Paused priorities
 
 1. **Release hygiene**
    - Publish a fresh npm version after the latest README, metadata, and AI audit updates.
@@ -49,7 +55,7 @@
 - No destructive cleanup without explicit user confirmation.
 - No broad dependency additions unless they materially improve local diagnostics.
 
-## Current growth focus
+## Paused growth focus
 
 - Make the GitHub landing page immediately understandable.
 - Keep install commands correct for the scoped npm package.

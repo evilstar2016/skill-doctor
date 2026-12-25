@@ -1,5 +1,5 @@
 name: Missing platform or path
-description: Request support for another agent platform, editor, or skill/rule path.
+description: Report a missing or changed skill/rule path on an already supported platform. New platforms are not being added (maintenance mode).
 title: "[platform]: "
 labels: ["platform", "needs-triage"]
 body:

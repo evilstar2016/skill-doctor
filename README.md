@@ -14,6 +14,8 @@
 
 Agent configuration accumulates across projects and platforms. `skill-doctor` helps explain inconsistent behavior by showing what is installed, what may compete, what deserves a security review, and what adds recurring context cost.
 
+> **Maintenance mode (since December 2026).** This project now receives only security fixes and scan-accuracy fixes. New platforms, UI features, and skill-library features are not planned. If you only use Claude Code, its built-in [`/skill-doctor`](https://code.claude.com/docs/en/skills.md) command reports skill usage and context cost.
+
 ## Get started
 
 Requires Node.js 20 or newer. Run a first scan without installing:
